@@ -1,0 +1,18 @@
+## Interface: 30300
+## Title: Healers Have To Die
+## Title: |cffFFFF00HealersHave|r|cffFF4500ToDie|r by |cfff48cbaPinkpower|r
+## Notes: Author: John Wellesz /// Адаптировал под Ascension |cfff48cbaPinkpower|r.
+## SavedVariables: HealersHaveToDieDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\AceAddon-3.0\AceAddon-3.0.xml
+Libs\AceEvent-3.0\AceEvent-3.0.xml
+Libs\AceDB-3.0\AceDB-3.0.xml
+Libs\AceConsole-3.0\AceConsole-3.0.xml
+Libs\AceGUI-3.0\AceGUI-3.0.xml
+Libs\AceConfig-3.0\AceConfig-3.0.xml
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+HealersHaveToDie.lua
